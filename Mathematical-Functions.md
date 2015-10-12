@@ -31,7 +31,7 @@ Description: Divide takes any number of arguments and divides the preceding argu
 
 `((((arg-1 / arg-2) / arg-3) ... ) arg-n)`
 
-Therefore a code fragment with its corresponding output is as follows:
+Therefore a function call with its corresponding output is as follows:
 
 `(/ 16 4 2)`
 
