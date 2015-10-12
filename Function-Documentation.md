@@ -11,9 +11,9 @@ Description: Add takes any number of arguments and adds them together.
 
 Syntax: `(- <param 1> <param 2> ... <param n>)`
 
-Description: Subtract takes any number of arguments and subtracts the arguments following the first argument from the first argument. This function can be thought of as doing:
+Description: Subtract takes any number of arguments and subtracts the arguments following the first argument from the first argument. This function can be thought of as doing the following written in mathematical syntax instead of the language's true syntax:
 
-             `arg-1 - (arg-2 + arg-3 + ... + arg-n)`
+             arg-1 - (arg-2 + arg-3 + ... + arg-n)
 
 
 **Function:** Multiply
