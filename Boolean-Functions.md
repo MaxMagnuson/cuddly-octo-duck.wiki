@@ -1,4 +1,4 @@
-Note: All instances of words surrounded by quotes in this documentation refers to actual string values.
+Note: All instances of words surrounded by quotes in this documentation are string literals.
 
 **Function:** Equals
 
